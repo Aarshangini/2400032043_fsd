@@ -1,0 +1,16 @@
+#include<stdio.h>
+main()
+{
+	int roll no;
+	float percentage;
+	char name[10];
+	char gender;
+	scanf("%s",name);
+	scanf("%d",&roll no);
+	scanf("%c",&gender);
+	scanf("%f",&percentage);
+	printf("%s",name);
+	printf("%d",roll no);
+	printf("%c",gender);
+	printf("%f",percentage);
+}
